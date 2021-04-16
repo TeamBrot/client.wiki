@@ -3,10 +3,10 @@
 Strategies
 -----
 
-[Basic Client](basic)
-[Rollout Client](rollouts)
-[MiniMax Client](minimax)
-[ProbabilityTable Client](probability-tables)
+[Basic Client](basic)\
+[Rollout Client](rollouts)\
+[MiniMax Client](minimax)\
+[ProbabilityTable Client](probability-tables)\
 [Combi Client](combi)
 
 Development
