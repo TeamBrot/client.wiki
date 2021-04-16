@@ -1,13 +1,12 @@
 ![logo](https://github.com/TeamBrot/client/blob/master/brot-icup.png)
-***
+--
 
-## Strategies
+Strategies
+-----
 
-[Basic](basic)
-[Rollouts](rollouts)
+[Basic Client](basic)
+[Rollout Client](rollouts)
 
-***
-
-## Development
-
+Development
+-----
 [Client Interface](client-interface)
