@@ -8,3 +8,6 @@ The number of leaves of a game tree grows exponentially with its depth. Therefor
 
 ## Implementation
 We only take players in account if they are close enough. If we want to consider two other players, we build two separate game trees and combine them afterwards. Also, we process the backpropagation for every depth of the tree. This allows us to use the time until the deadline optimally.
+
+## Conclusion
+MiniMax plays optimally if the depth of the calculated game tree reaches the end of the game. Therefore, it is a good strategy for the end game.
