@@ -1,4 +1,3 @@
-# MiniMax
 ## Concept and adaptation
 The MiniMax is concept of game theory. It is used for games of perfect information where two players move one after the other. First of all, the algorithm builds a game tree with a certain depth. Every leaf of the tree represents a state of the game. The next step is to evaluate these leaves using a heuristic. To evaluate all the vertices of the tree, the algorithm minimizes the heuristic for the opposite player and maximizes the heuristic for the own player. This allows the own player to always choose the best move even if the opposite player moves perfectly.
 
