@@ -1,1 +1,1 @@
-The Combi Client combines the advantages of the MiniMax algorithm, rollouts and probability tables.
+The Combi Client combines the advantages of the MiniMax algorithm, rollouts and probability tables. It is our final solution that we submitted. How the the combi client combines the three strategies is determined by different parameters. Detailed information about them can be found in our paper.
