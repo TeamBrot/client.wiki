@@ -1,0 +1,1 @@
+The Combi Client combines the advantages of the MiniMax algorithm, rollouts and probability tables.
